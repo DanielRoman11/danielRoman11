@@ -30,41 +30,22 @@
 
 <h3 align="center">Frameworks and Tools:</h3>
 
-<p align="center"> 
-  <a href="https://nestjs.com/" target="_blank"> 
-    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/NestJS.svg/1242px-NestJS.svg.png?20221211225055" alt="nestjs" width="40" height="40"/> 
-  </a>
-  <a href="https://vitejs.dev/guide/" target="_blank"> 
-    <img src="https://cdn.worldvectorlogo.com/logos/react-2.svg" alt="react" width="40" height="40"/> 
-  </a>  
-  <a href="https://www.typescriptlang.org/" target="_blank"> 
-    <img src="https://cdn.worldvectorlogo.com/logos/typescript.svg" alt="typescript" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.docker.com/" target="_blank"> 
-    <img src="https://cdn.worldvectorlogo.com/logos/docker-4.svg" alt="docker" width="40" height="40"/> 
-  </a>
-  <a href="https://tailwindcss.com/" target="_blank"> 
-    <img src="https://cdn.worldvectorlogo.com/logos/tailwind-css-2.svg" alt="tailwind" width="40" height="40"/> 
-  </a>
-  <a href="https://git-scm.com/" target="_blank"> 
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> 
-  </a>
-  <a href="https://www.linux.org/" target="_blank"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.mongodb.com/" target="_blank"> 
-    <img src="https://cdn.worldvectorlogo.com/logos/mongodb-icon-1.svg" alt="mongo" width="40" height="40"/> 
-  </a>  
-  <a href="https://www.mysql.com/" target="_blank"> 
-    <img src="https://www.vectorlogo.zone/logos/mysql/mysql-icon.svg" alt="mysql" width="40" height="40"/> 
-  </a>  
-  <a href="https://www.postgresql.org/" target="_blank"> 
-    <img src="https://cdn.worldvectorlogo.com/logos/postgresql.svg" alt="postgres" width="40" height="40"/> 
-  </a>
-  <br>
-  <img src="https://techstack-generator.vercel.app/restapi-icon.svg" alt="icon" width="50" height="50" />
-  <img src="https://techstack-generator.vercel.app/graphql-icon.svg" alt="icon" width="50" height="50" />
-</p>
+  <table align="center">
+  <tr>
+    <td><a href="https://nestjs.com/" target="_blank"><img src="https://nestjs.com/img/logo-small.svg" width="40" height="40"/></a></td>
+    <td><a href="https://vitejs.dev/guide/" target="_blank"><img src="https://cdn.worldvectorlogo.com/logos/react-2.svg" width="40" height="40"/></a></td>
+    <td><a href="https://www.typescriptlang.org/" target="_blank"><img src="https://cdn.worldvectorlogo.com/logos/typescript.svg" width="40" height="40"/></a></td>
+    <td><a href="https://www.docker.com/" target="_blank"><img src="https://cdn.worldvectorlogo.com/logos/docker-4.svg" width="40" height="40"/></a></td>
+    <td><a href="https://tailwindcss.com/" target="_blank"><img src="https://cdn.worldvectorlogo.com/logos/tailwind-css-2.svg" width="40" height="40"/></a></td>
+    <td><a href="https://git-scm.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="40" height="40"/></a></td>
+    <td><a href="https://www.linux.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="40" height="40"/></a></td>
+    <td><a href="https://www.mongodb.com/" target="_blank"><img src="https://cdn.worldvectorlogo.com/logos/mongodb-icon-1.svg" width="40" height="40"/></a></td>
+    <td><a href="https://www.mysql.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/mysql/mysql-icon.svg" width="40" height="40"/></a></td>
+    <td><a href="https://www.postgresql.org/" target="_blank"><img src="https://cdn.worldvectorlogo.com/logos/postgresql.svg" width="40" height="40"/></a></td>
+    <td><img src="https://techstack-generator.vercel.app/restapi-icon.svg" width="50" height="50"/></td>
+    <td><img src="https://techstack-generator.vercel.app/graphql-icon.svg" width="50" height="50"/></td>
+  </tr>
+</table>
 
 <p align= "center">
   <img height= "150" src="https://github-readme-stats.vercel.app/api?username=danielroman11&theme=react&show_icons=true&include_all_commits=true" />
