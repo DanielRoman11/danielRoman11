@@ -33,7 +33,6 @@
   <table align="center">
   <tr>
     <td><a href="https://nestjs.com/" target="_blank"><img src="https://nestjs.com/img/logo-small.svg" width="40" height="40"/></a></td>
-    <td><a href="https://vitejs.dev/guide/" target="_blank"><img src="https://cdn.worldvectorlogo.com/logos/react-2.svg" width="40" height="40"/></a></td>
     <td><a href="https://www.typescriptlang.org/" target="_blank"><img src="https://cdn.worldvectorlogo.com/logos/typescript.svg" width="40" height="40"/></a></td>
     <td><a href="https://www.docker.com/" target="_blank"><img src="https://cdn.worldvectorlogo.com/logos/docker-4.svg" width="40" height="40"/></a></td>
     <td><a href="https://tailwindcss.com/" target="_blank"><img src="https://cdn.worldvectorlogo.com/logos/tailwind-css-2.svg" width="40" height="40"/></a></td>
@@ -41,9 +40,6 @@
     <td><a href="https://www.linux.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="40" height="40"/></a></td>
     <td><a href="https://www.mongodb.com/" target="_blank"><img src="https://cdn.worldvectorlogo.com/logos/mongodb-icon-1.svg" width="40" height="40"/></a></td>
     <td><a href="https://www.mysql.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/mysql/mysql-icon.svg" width="40" height="40"/></a></td>
-    <td><a href="https://www.postgresql.org/" target="_blank"><img src="https://cdn.worldvectorlogo.com/logos/postgresql.svg" width="40" height="40"/></a></td>
-    <td><img src="https://techstack-generator.vercel.app/restapi-icon.svg" width="50" height="50"/></td>
-    <td><img src="https://techstack-generator.vercel.app/graphql-icon.svg" width="50" height="50"/></td>
   </tr>
 </table>
 
