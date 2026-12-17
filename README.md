@@ -3,17 +3,17 @@
   <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35">
   , I'm Daniel Román 🇨🇴
 </h1>
-<h3 align="center">Full Stack developer from Colombia</h3>
+<h3 align="center">3+ years Software Engineer from Colombia</h3>
 
 <p align="center">
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Freeman&size=40&duration=1000&pause=1500&color=F71A4D&center=true&vCenter=true&width=600&height=90&lines=Frontend+Developer%2C;Backend+Developer%2C;Active+Learner+%26+Researcher%2C;Love+to+Learn+new+Staff%2C;Passionate+Programmer%2C" alt="Typing SVG" /></a>
 </p>
 
-- 📚 My stack is **MongoDB/PostgresSQL, Nextjs, Nestjs, Typescript**, backend strong.
+- 📚 My stack is **React, Go, Typescript, bash, Docker and AWS services**.
 
-- 🌱 I’m currently learning **Microservices, AWS ECS, AWS Lambda**.
+- 🌱 I’m currently learning AWS to get the **AWS Certified Developer - Associate**.
 
-- 🙆🏻‍♂️ I’m working on **[BORD](https://landing.bord.co/)** as a **FullStack Developer**.
+- 🙆🏻‍♂️ I’m working on **[BORD](https://landing.bord.co/)** as a **Software Architect**.
 
 - 📫 How to reach me: **me@daker.dev**.
 
